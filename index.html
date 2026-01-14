@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Jasa Service AC Profesional</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>JASA SERVICE AC PROFESIONAL</h1>
+  <p>Cuci • Perbaikan • Bongkar Pasang • Jual Beli AC Bekas</p>
+  <a class="btn-wa" href="https://wa.me/6287804999952" target="_blank">
+    📞 Order via WhatsApp
+  </a>
+</header>
+
+<section>
+  <h2>🔧 Layanan Kami</h2>
+  <div class="services">
+    <div class="card fade">
+      <h3>❄️ Service AC</h3>
+      <p>Cuci AC, isi freon, AC bocor & tidak dingin</p>
+    </div>
+    <div class="card fade">
+      <h3>🛠️ Bongkar Pasang</h3>
+      <p>AC baru & bekas, rumah, kantor, ruko</p>
+    </div>
+    <div class="card fade">
+      <h3>♻️ Jual Beli AC Bekas</h3>
+      <p>AC bekas layak pakai & bergaransi</p>
+    </div>
+  </div>
+</section>
+
+<section class="bg">
+  <h2>🧊 AC Bekas Ready</h2>
+  <div class="products">
+    <div class="product fade">
+      <h3>AC Bekas 1 PK</h3>
+      <p>Harga: Rp 2.000.000</p>
+      <button onclick="orderWA('AC Bekas 1 PK')">Pesan</button>
+    </div>
+    <div class="product fade">
+      <h3>AC Bekas 1/2 PK</h3>
+      <p>Harga: Rp 1.500.000</p>
+      <button onclick="orderWA('AC Bekas 1/2 PK')">Pesan</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>📸 Galeri Pekerjaan</h2>
+  <div class="gallery">
+     <img src="images/kerja1.jpg" class="img fade">
+     <img src="images/kerja2.jpg" class="img fade">
+     <img src="images/kerja3.jpg" class="img fade">
+  </div>
+</section>
+
+<section class="bg">
+  <h2>⭐ Testimoni Pelanggan</h2>
+  <div class="testi">
+    <div class="card fade">
+      <p>“AC jadi dingin banget, teknisi ramah”</p>
+      <strong>- Budi</strong>
+    </div>
+    <div class="card fade">
+      <p>“Harga jujur & cepat datang”</p>
+      <strong>- Sari</strong>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>📝 Form Order</h2>
+  <form onsubmit="sendForm(event)" class="fade">
+    <input type="text" id="nama" placeholder="Nama" required>
+    <input type="text" id="alamat" placeholder="Alamat" required>
+    <select id="layanan">
+      <option>Service AC</option>
+      <option>Bongkar Pasang</option>
+      <option>Beli AC Bekas</option>
+    </select>
+    <button type="submit">Kirim ke WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Jasa Service AC | Profesional & Terpercaya</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
